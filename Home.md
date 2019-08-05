@@ -32,3 +32,4 @@ Moving forward for discussion in the Tuesday morning retro:
 ## Useful links for learning
 * Xunit testing framework: https://xunit.net/docs/getting-started/netcore/cmdline
 * 'Develop and Publish Flappy Bird in 3 Hours With Unity3D' - https://www.youtube.com/watch?v=A-GkNM8M5p8
+* [Unit testing xunit using Visual Studio Code - YouTube](https://www.youtube.com/watch?v=HQmbAdjuB88)
