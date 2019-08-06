@@ -22,14 +22,32 @@ Agreement on game feateures:
 * Scoreboard
 * Clock
 
-
 Moving forward for discussion in the Tuesday morning retro:
 
 * create Trello tickets/user stories
 
+## Tuesday 6th August - Stand-up 10am
 
+Team is happy with the progress from yesterday
+
+Danny has written a test using C#.
+
+Team did a model of the different pages of the app.
+
+* Log in page to have start and quit buttons
+* Next page has countdown timer
+* Next page is game screen
+
+To start day with everyone doing an hour of individually learning C#
+
+This afternoon team to work in pairs to spike character and landscape.
+
+2pm standup to review progress
+
+Retro at 4pm
 
 ## Useful links for learning
 * Xunit testing framework: https://xunit.net/docs/getting-started/netcore/cmdline
 * 'Develop and Publish Flappy Bird in 3 Hours With Unity3D' - https://www.youtube.com/watch?v=A-GkNM8M5p8
 * [Unit testing xunit using Visual Studio Code - YouTube](https://www.youtube.com/watch?v=HQmbAdjuB88)
+* Basketball game, 34 min tutorial - https://www.youtube.com/watch?v=u1eSQbW2adI&t=1806s
