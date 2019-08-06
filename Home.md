@@ -13,7 +13,7 @@ Key points:
 * Games can be built using Unity software and also from scratch using code - agreed to go with the latter for a 
   better learning experience
 
-Agreement on game feateures:
+Agreement on game features:
 
 * Endless scrolling game
 * Random maps generator
@@ -45,6 +45,19 @@ This afternoon team to work in pairs to spike character and landscape.
 2pm standup to review progress
 
 Retro at 4pm
+
+## Tuesday 6th August - Stand-up 2pm
+
+Danny has test driven “Hello World”
+
+Using [Fact] over a method flags that method at as a test
+
+Need to match tests to the program via dependencies.
+
+Group have made progress with learning C# (with some TDD understanding).
+
+Plan for rest of the afternoon is to try and test drive the game in pairs/threes (Danny’s team to do the scaffold).
+
 
 ## Useful links for learning
 * Xunit testing framework: https://xunit.net/docs/getting-started/netcore/cmdline
