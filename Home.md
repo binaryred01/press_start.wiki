@@ -51,3 +51,4 @@ Retro at 4pm
 * 'Develop and Publish Flappy Bird in 3 Hours With Unity3D' - https://www.youtube.com/watch?v=A-GkNM8M5p8
 * [Unit testing xunit using Visual Studio Code - YouTube](https://www.youtube.com/watch?v=HQmbAdjuB88)
 * Basketball game, 34 min tutorial - https://www.youtube.com/watch?v=u1eSQbW2adI&t=1806s
+* Xunit download - https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.401-macos-x64-installer
