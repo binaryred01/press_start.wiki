@@ -58,6 +58,23 @@ Group have made progress with learning C# (with some TDD understanding).
 
 Plan for rest of the afternoon is to try and test drive the game in pairs/threes (Danny’s team to do the scaffold).
 
+## Tuesday 6th August - Session with Dana at 3:15pm
+
+Key takeaways from session:
+
+* Timebox sessions using the Pomodoro Technique to reduce distractions
+* Do a mood check in each morning
+* Rotate ownership of meetings
+* Give structured feedback
+* Be conscious of wellbeing
+
+## Tuesday 6th August - Retro 4:30pm
+
+* Carl and Remy have coded a basic character that can jump..
+* Danny, Jake and Chris connected to github and set up a deployment emulator for iOS and android.
+
+To discuss next steps in the morning..
+
 
 ## Useful links for learning
 * Xunit testing framework: https://xunit.net/docs/getting-started/netcore/cmdline
