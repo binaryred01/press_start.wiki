@@ -52,3 +52,4 @@ Retro at 4pm
 * [Unit testing xunit using Visual Studio Code - YouTube](https://www.youtube.com/watch?v=HQmbAdjuB88)
 * Basketball game, 34 min tutorial - https://www.youtube.com/watch?v=u1eSQbW2adI&t=1806s
 * Xunit download - https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.401-macos-x64-installer
+* TDD BASICS WITH C# https://www.youtube.com/watch?v=l4xhTq4qmC0
