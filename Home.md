@@ -75,6 +75,38 @@ Key takeaways from session:
 
 To discuss next steps in the morning..
 
+## Wednesday 7th August - Stand up 11am
+
+Session lead by Remy
+
+Mood check in: everyone feeling good (7 and above)
+
+Done:
+
+* Homepage for iOS/android
+* Basic game design done - ground and character
+
+
+To Do:
+
+* Count down page
+* More work on character physics
+* Obstacles
+* Deployment onto hardware
+* Leaderboard with database
+
+MVP:
+* homepage
+* 1 obstacle that continuously scrolls across screen
+* game ends when hit obstacle
+* ceiling
+
+Not sure how to test at the moment.. Could test behaviour of objects
+
+Plan for the day:
+* Carl and Chris to look at game physics
+* Remy and Danny to look at deployment
+
 
 ## Useful links for learning
 * Xunit testing framework: https://xunit.net/docs/getting-started/netcore/cmdline
