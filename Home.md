@@ -131,6 +131,34 @@ Looking forward:
 * Maybe start again
 * Reconsider Xamarin
 
+## Thursday 8th August - 10am Standup
+
+Mood check in (out of 5 - 5 being ecstatic):
+
+* 4
+* 4.1
+* 4
+* 4
+* 0
+
+Happy points:
+* Have a working version of game with great images (via app called Gimp)
+* Worked so hard that some members had to be forcibly removed from the building at 7:30pm
+
+Areas to think about:
+* Not deployed to phone
+* No tests
+
+Plan for today/tomorrow:
+* Jake, Remy and Carl to link code to github
+* Everyone to then have code on their machine 
+* Remy, Jake and Carl to research deployment (possibly directly from Unity)
+* Danny and Chris to look at testing using Xunit
+* Look at using an array to store highscores
+
+Misc:
+* Dinner from 6pm
+* Have costumes for demo day?
 
 ## Useful links for learning
 * Xunit testing framework: https://xunit.net/docs/getting-started/netcore/cmdline
