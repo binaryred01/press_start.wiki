@@ -108,6 +108,30 @@ Plan for the day:
 * Remy and Danny to look at deployment
 
 
+## Wednesday 7th August 5:30pm - Retro
+
+Lead by Jake
+
+Positives:
+
+* Team have showed good persistence
+* Everyone has gained a better understanding of C#
+* Carl and Remy met their mum's for lunch
+
+Areas to work on:
+
+* Frustrating day..
+* Tutorials not always helpful without context
+* Unlikely to reach MVP we hoped for
+* Need more guidance with Xamarin
+* No tests..
+
+Looking forward:
+
+* Maybe start again
+* Reconsider Xamarin
+
+
 ## Useful links for learning
 * Xunit testing framework: https://xunit.net/docs/getting-started/netcore/cmdline
 * 'Develop and Publish Flappy Bird in 3 Hours With Unity3D' - https://www.youtube.com/watch?v=A-GkNM8M5p8
